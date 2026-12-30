@@ -1,0 +1,20 @@
+{
+  "name": "ask-girard",
+  "version": "1.0.0",
+  "description": "Anthropological diagnostic skills from René Girard's bilingual corpus (124 EN/FR/DE primary sources): decode mimetic desire triangles, audit media scapegoat cascades, and analyze status asceticism and visual contagion.",
+  "author": {
+    "name": "Creative Intelligence Agency",
+    "url": "https://creativeintel.agency"
+  },
+  "homepage": "https://renegirard-wiki.vercel.app",
+  "repository": "https://github.com/cdeistopened/renegirard-wiki",
+  "license": "MIT",
+  "keywords": [
+    "rene-girard",
+    "mimetic-desire",
+    "scapegoat",
+    "anthropology",
+    "strategy",
+    "crisis-audit"
+  ]
+}

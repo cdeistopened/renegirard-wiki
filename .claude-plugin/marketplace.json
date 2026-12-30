@@ -1,0 +1,21 @@
+{
+  "name": "girard-wiki",
+  "owner": {
+    "name": "Creative Intelligence Agency",
+    "url": "https://skillstack.md"
+  },
+  "metadata": {
+    "description": "Anthropological diagnostic skills from René Girard's bilingual corpus (124 EN/FR/DE primary sources): decode mimetic desire triangles, audit media scapegoat cascades, and analyze status asceticism and visual contagion.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ask-girard",
+      "description": "Anthropological diagnostic skills from René Girard's bilingual corpus (124 EN/FR/DE primary sources): decode mimetic desire triangles, audit media scapegoat cascades, and analyze status asceticism and visual contagion.",
+      "version": "1.0.0",
+      "source": "./",
+      "homepage": "https://renegirard-wiki.vercel.app",
+      "repository": "https://github.com/cdeistopened/renegirard-wiki"
+    }
+  ]
+}
